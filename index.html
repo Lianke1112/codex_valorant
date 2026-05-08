@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>无畏契约英雄档案</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark">V</span>
+          <span class="brand-text">VALORANT AGENTS</span>
+        </div>
+        <a class="top-link" href="#agents">查看特工</a>
+      </nav>
+
+      <div class="hero-content">
+        <p class="eyebrow">战术射击 · 技能博弈 · 团队协作</p>
+        <h1>无畏契约英雄介绍</h1>
+        <p class="hero-copy">
+          认识无畏契约中最具代表性的特工。每一位英雄都带着独特的技能组、战术定位和个人气质，
+          从正面突破到情报压制，每一次回合都能打出完全不同的节奏。
+        </p>
+
+        <div class="hero-stats">
+          <div class="stat-card">
+            <strong>4</strong>
+            <span>角色定位</span>
+          </div>
+          <div class="stat-card">
+            <strong>6</strong>
+            <span>精选特工</span>
+          </div>
+          <div class="stat-card">
+            <strong>∞</strong>
+            <span>战术组合</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section intro">
+        <div>
+          <p class="section-kicker">阵容逻辑</p>
+          <h2>四种定位，构成一场攻防博弈</h2>
+        </div>
+        <p class="section-copy">
+          决斗者负责撕开枪线，先锋负责探点与开团，控场者负责烟雾与分割视野，守卫则通过陷阱与防守技能稳住后方。
+          一套完整阵容，不只是角色堆叠，而是信息、空间和时机的精确配合。
+        </p>
+      </section>
+
+      <section class="section filters" id="agents">
+        <div>
+          <p class="section-kicker">快速筛选</p>
+          <h2>按定位查看特工</h2>
+        </div>
+        <div class="filter-group" aria-label="特工定位筛选">
+          <button class="filter-btn is-active" data-role="all">全部</button>
+          <button class="filter-btn" data-role="决斗者">决斗者</button>
+          <button class="filter-btn" data-role="先锋">先锋</button>
+          <button class="filter-btn" data-role="控场者">控场者</button>
+          <button class="filter-btn" data-role="守卫">守卫</button>
+        </div>
+      </section>
+
+      <section class="agent-grid">
+        <article class="agent-card accent-red" data-role="决斗者">
+          <div class="agent-head">
+            <span class="role-tag">决斗者</span>
+            <span class="agent-code">01</span>
+          </div>
+          <h3>捷风 Jett</h3>
+          <p class="agent-origin">韩国</p>
+          <p class="agent-desc">
+            高机动性的代表角色，擅长利用冲刺和升空迅速改变枪位，创造先手击杀机会。
+          </p>
+          <ul class="skill-list">
+            <li>瞬云：快速制造短时烟雾</li>
+            <li>逐风：冲刺切位，撕开防线</li>
+            <li>刀锋风暴：高爆发终极技能</li>
+          </ul>
+        </article>
+
+        <article class="agent-card accent-orange" data-role="决斗者">
+          <div class="agent-head">
+            <span class="role-tag">决斗者</span>
+            <span class="agent-code">02</span>
+          </div>
+          <h3>雷兹 Raze</h3>
+          <p class="agent-origin">巴西</p>
+          <p class="agent-desc">
+            用爆炸物掌控近距离交战节奏，适合冲点清角，能在复杂地形里快速建立人数优势。
+          </p>
+          <ul class="skill-list">
+            <li>彩雷飞溅：压制狭窄区域</li>
+            <li>花车巡游：探路并逼退敌人</li>
+            <li>晚安焰火：火箭筒级终结能力</li>
+          </ul>
+        </article>
+
+        <article class="agent-card accent-blue" data-role="先锋">
+          <div class="agent-head">
+            <span class="role-tag">先锋</span>
+            <span class="agent-code">03</span>
+          </div>
+          <h3>猎枭 Sova</h3>
+          <p class="agent-origin">俄罗斯</p>
+          <p class="agent-desc">
+            情报型先锋，擅长通过侦测箭与无人机获取站点信息，为队友提供精准开团条件。
+          </p>
+          <ul class="skill-list">
+            <li>侦测箭：标记潜在敌人位置</li>
+            <li>夜枭无人机：安全探点</li>
+            <li>猎人之怒：远距离精准打击</li>
+          </ul>
+        </article>
+
+        <article class="agent-card accent-green" data-role="控场者">
+          <div class="agent-head">
+            <span class="role-tag">控场者</span>
+            <span class="agent-code">04</span>
+          </div>
+          <h3>蝰蛇 Viper</h3>
+          <p class="agent-origin">美国</p>
+          <p class="agent-desc">
+            依靠毒幕与腐蚀技能切割地图，能持续消耗对手资源，是控图与残局强者。
+          </p>
+          <ul class="skill-list">
+            <li>毒云：封锁关键枪线</li>
+            <li>剧毒帷幕：长线切割战场</li>
+            <li>蝰腹：制造高压禁区</li>
+          </ul>
+        </article>
+
+        <article class="agent-card accent-gold" data-role="守卫">
+          <div class="agent-head">
+            <span class="role-tag">守卫</span>
+            <span class="agent-code">05</span>
+          </div>
+          <h3>贤者 Sage</h3>
+          <p class="agent-origin">中国</p>
+          <p class="agent-desc">
+            团队稳定器，兼具治疗、复活和地形阻断能力，在防守与拖节奏方面表现极强。
+          </p>
+          <ul class="skill-list">
+            <li>治疗法球：维持团队续航</li>
+            <li>屏障宝珠：重塑进攻路线</li>
+            <li>再起：关键回合逆转战局</li>
+          </ul>
+        </article>
+
+        <article class="agent-card accent-violet" data-role="守卫">
+          <div class="agent-head">
+            <span class="role-tag">守卫</span>
+            <span class="agent-code">06</span>
+          </div>
+          <h3>奇乐 Killjoy</h3>
+          <p class="agent-origin">德国</p>
+          <p class="agent-desc">
+            科技型守卫，以炮台、警报机器人和封锁装置闻名，擅长建立稳固防守据点。
+          </p>
+          <ul class="skill-list">
+            <li>炮台：自动压制与补枪</li>
+            <li>纳米蜂群：强力拖点工具</li>
+            <li>全面封锁：迫使敌人让出区域</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
